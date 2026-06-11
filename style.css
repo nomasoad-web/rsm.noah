@@ -1,0 +1,10 @@
+body {
+background-color: #5fabe9;
+}
+h1 {
+    color: hsl(0, 0%, 96%);
+}
+
+img {
+    border-radius: 600%;
+}
